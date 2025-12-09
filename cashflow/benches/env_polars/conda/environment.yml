@@ -1,0 +1,10 @@
+channels:
+- conda-forge
+- nodefaults
+dependencies:
+- python=3.12
+# https://conda-forge.org/docs/maintainer/knowledge_base/#switching-blas-implementation
+- libblas=3.9.0=*openblas
+- polars=1.*
+# we pin pyperf to the same version across benches
+- pyperf=2.6.2
